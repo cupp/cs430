@@ -8,7 +8,7 @@ The software is also free: [Digital](https://github.com/hneemann/Digital) for lo
 
 ## Lessons
 
-Handouts are given out on paper in class. A PDF of each one is added after class, with the slides and solutions.
+Handouts are given out on paper in class. A PDF of each one is added after class with the solutions, and for a few lessons the slides.
 
 | Lesson | Date | Topic | Reading | Materials |
 |---|---|---|---|---|
@@ -74,4 +74,4 @@ Handouts are given out on paper in class. A PDF of each one is added after class
 
 ## License
 
-These materials are licensed under the [MIT License](LICENSE).
+The handouts, notes, slides, solution sheets and problem statements are licensed under [CC BY-SA 4.0](LICENSE). The code and circuit files are licensed under the [MIT License](LICENSE-CODE).
